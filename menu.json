@@ -13,28 +13,28 @@
       "name": "Pirmdiena",
       "date": "",
       "soup": "Rosoļņiks ar zaļumiem",
-      "main": "Maltās gaļas sacepums ar burkānu-majonēzes salātiem",
+      "main": "Makaronu penne ar malto gaļu",
       "dessert": ""
     },
     {
       "name": "Otrdiena",
       "date": "",
-      "soup": "Skābu kāpostu zupa",
-      "main": "Plovs ar vistas gaļu",
+      "soup": "Tomātu krēmzupa ar sieru un grauzdiņiem",
+      "main": "Vistas karbonādes ar dārzeņu ragū un saldkrējuma mērci",
       "dessert": ""
     },
     {
       "name": "Trešdiena",
       "date": "",
-      "soup": "",
-      "main": "",
+      "soup": "Puravu dārzeņu zupa",
+      "main": "Vistas gabaliņi garšaugos ar kartupeļu biezeni",
       "dessert": ""
     },
     {
       "name": "Ceturtdiena",
       "date": "",
-      "soup": "Frikadeļu zupa",
-      "main": "Vistas frikasē ar krāsnī ceptiem kartupeļiem un kāpostu-burkānu salātiem",
+      "soup": "Turku zirņu zupa",
+      "main": "Bekona čedaras mērce ar griķiem un marinētiem gurķiem",
       "dessert": ""
     }
   ],
@@ -42,8 +42,8 @@
     "name": "Piektdiena",
     "date": "",
     "tag": "",
-    "heading": "Cūkgaļas gulašs ar vārītiem kartupeļiem un gurķu salātiem",
-    "text": "Zupā: Vistas rīsu zupa.",
+    "heading": "Vistas teryaki ar rīsiem",
+    "text": "Zupā: Pupiņu zupa",
     "phone": ""
   },
   "library": {
