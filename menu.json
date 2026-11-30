@@ -6,15 +6,13 @@
     "soupSet": "komplektā 2,50 €",
     "main": "5,70 €",
     "combo": "8,00 €",
-    "dessert": "2,50 €",
-    "mainSet": "komplektā 5,50 €",
-    "combo2": "10,50 €"
+    "dessert": "2,50 €"
   },
   "days": [
     {
       "name": "Pirmdiena",
       "date": "",
-      "soup": "Dārzeņu krēmzupa ar pesto un cieto sieru",
+      "soup": "Rosoļņiks ar zaļumiem",
       "main": "Maltās gaļas sacepums ar burkānu-majonēzes salātiem",
       "dessert": ""
     },
@@ -43,7 +41,7 @@
   "friday": {
     "name": "Piektdiena",
     "date": "",
-    "tag": "Piektdienas piedāvājums",
+    "tag": "",
     "heading": "Cūkgaļas gulašs ar vārītiem kartupeļiem un gurķu salātiem",
     "text": "Zupā: Vistas rīsu zupa.",
     "phone": ""
