@@ -19,22 +19,22 @@
     {
       "name": "Otrdiena",
       "date": "",
-      "soup": "Tomātu krēmzupa ar sieru un grauzdiņiem",
-      "main": "Vistas karbonādes ar dārzeņu ragū un saldkrējuma mērci",
+      "soup": "Skābeņu zupa",
+      "main": "Vistas frikasē ar krāsnī ceptiem kartupeļiem un kāpostu-burkānu salātiem",
       "dessert": ""
     },
     {
       "name": "Trešdiena",
       "date": "",
-      "soup": "Puravu dārzeņu zupa",
-      "main": "Vistas gabaliņi garšaugos ar kartupeļu biezeni",
+      "soup": "Vistas buljonzupa ar dārzeņiem",
+      "main": "Maltās gaļas mērce ar ceptiem kartupeļiem un marinētu gurķi",
       "dessert": ""
     },
     {
       "name": "Ceturtdiena",
       "date": "",
-      "soup": "Turku zirņu zupa",
-      "main": "Bekona čedaras mērce ar griķiem un marinētiem gurķiem",
+      "soup": "Gulašzupa",
+      "main": "Vistas karijs ar rīsiem",
       "dessert": ""
     }
   ],
@@ -42,8 +42,8 @@
     "name": "Piektdiena",
     "date": "",
     "tag": "",
-    "heading": "Vistas teryaki ar rīsiem",
-    "text": "Zupā: Pupiņu zupa",
+    "heading": "Šķelto zirņu zupa",
+    "text": "Vistas giross ar BBQ un pašmāju frī",
     "phone": ""
   },
   "library": {
@@ -112,6 +112,7 @@
       "Burkānu-kartupeļu krēmzupa ar puravu un grauzdiņiem"
     ],
     "mains": [
+      "Maltās gaļas mērce ar ceptiem kartupeļiem un marinētu gurķi",
       "Bekona čedaras mērce ar griķiem un marinētiem gurķiem",
       "Vistas gabaliņi garšaugos ar kartupeļu biezeni",
       "Makaronu penne ar malto gaļu",
