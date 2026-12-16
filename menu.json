@@ -12,29 +12,29 @@
     {
       "name": "Pirmdiena",
       "date": "",
-      "soup": "Burkānu-ķirbju krēmzupa ar maizes grauzdiņiem un ķirbju sēklām",
-      "main": "Cūkgaļas gulašs ar vārītiem kartupeļiem",
+      "soup": "Svaigu kāpostu zupa",
+      "main": "Vistas, šampinjonu mērce ar griķiem",
       "dessert": ""
     },
     {
       "name": "Otrdiena",
       "date": "",
-      "soup": "Skābeņu zupa",
-      "main": "Vistas frikasē ar krāsnī ceptiem kartupeļiem un kāpostu-burkānu salātiem",
+      "soup": "Skābu kāpostu zupa",
+      "main": "Cūkgaļas bumbiņas saldajā čili mērcē ar rīsiem",
       "dessert": ""
     },
     {
       "name": "Trešdiena",
       "date": "",
-      "soup": "Vistas buljonzupa ar dārzeņiem",
-      "main": "Maltās gaļas mērce ar ceptiem kartupeļiem un marinētu gurķi",
+      "soup": "Biešu zupa",
+      "main": "Cūkgaļas gulašs ar vārītiem kartupeļiem",
       "dessert": ""
     },
     {
       "name": "Ceturtdiena",
       "date": "",
-      "soup": "Gulašzupa",
-      "main": "Vistas karijs ar rīsiem",
+      "soup": "Soļanka",
+      "main": "Vistas stilbiņi ar rīsiem un svaigajiem salātiem",
       "dessert": ""
     }
   ],
@@ -42,8 +42,8 @@
     "name": "Piektdiena",
     "date": "",
     "tag": "",
-    "heading": "Šķelto zirņu zupa",
-    "text": "Vistas giross ar BBQ un pašmāju frī",
+    "heading": "Ķirbju-burkānu krēmzupa ar zaļumu pesto",
+    "text": "Cūkgaļas kotletes ar vārītiem apceptiem kartupeļiem un šampinjonu mērci",
     "phone": ""
   },
   "library": {
@@ -112,6 +112,9 @@
       "Burkānu-kartupeļu krēmzupa ar puravu un grauzdiņiem"
     ],
     "mains": [
+      "Vistas stilbiņi ar rīsiem un svaigajiem salātiem",
+      "Cūkgaļas bumbiņas saldajā čili mērcē ar rīsiem",
+      "Vistas, šampinjonu mērce ar griķiem",
       "Maltās gaļas mērce ar ceptiem kartupeļiem un marinētu gurķi",
       "Bekona čedaras mērce ar griķiem un marinētiem gurķiem",
       "Vistas gabaliņi garšaugos ar kartupeļu biezeni",
